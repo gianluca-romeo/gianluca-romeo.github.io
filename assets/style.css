@@ -145,3 +145,22 @@ body{background:var(--paper)}
     display: none;
   }
 }
+
+/* No divider before the first research project */
+.projects {
+  border-top: 0;
+}
+
+.projects .project:first-of-type {
+  border-top: 0;
+}
+
+/* Center the portrait on mobile */
+@media (max-width: 760px) {
+  .profile {
+    width: 100%;
+    justify-self: center;
+    margin-inline: auto;
+  }
+}
+
